@@ -1,0 +1,65 @@
+CREATE DATABASE bsis3b
+
+
+CREATE TABLE Employee (
+EmployeeID INT PRIMARY KEY,
+FirstName VARCHAR(50),
+LastName VARCHAR(50),
+DateofBirth VARCHAR(50),
+CivilStatus VARCHAR(50),
+Nationality VARCHAR(50),
+Department VARCHAR(50)
+);
+
+CREATE TABLE Employment (
+EmployeeID INT PRIMARY KEY,
+Position VARCHAR(50),
+DateofHired VARCHAR(50)
+);
+
+CREATE TABLE contactinformation (
+EmployeeID INT PRIMARY KEY,
+PhoneNumber VARCHAR(50),
+EmailAddress VARCHAR(50)
+);
+
+CREATE TABLE GOVERNMENT IDs (
+EmployeeID INT PRIMARY KEY,
+IDType VARCHAR(50),
+IDNumber VARCHAR(50)
+);
+
+CREATE TABLE WORK STATUS (
+EmployeeID INT PRIMARY KEY,
+EmploymentType VARCHAR(50),
+WorkStatus VARCHAR(50)
+);
+ 
+INSERT INTO employee(EmployeeID,Firstname,Lastname,Dateofbirth,CivilStatus,Nationality,Department)
+VALUES ('001','juan','Delacruz','12/5/2000','single','Filipino','IT');
+
+INSERT INTO employment(EmployeeID,Position,DateofHired)
+VALUES ('001','Programmer','1/6/2023');
+
+INSERT INTO contactinformation(EmployeeID,Phonenumber,Emailaddress)
+VALUES ('001','0912-345-6789','juan.delacruz@company.ph');
+
+INSERT INTO governmentIDs(EmployeeID,IDType,IDnumber)
+VALUES ('001','SSS,'34-123-4567-8');
+
+INSERT INTO workstatus(EmployeeID,EmploymentType,WorkStatus)
+VALUES ('001','regular,'active');
+
+SELECT = FROM contactinformation
+WHERE 
+
+
+
+
+
+
+
+ 
+
+
+        
